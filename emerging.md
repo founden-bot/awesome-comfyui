@@ -10,7 +10,7 @@
 
 ## Custom Nodes and Plugins
 
-- [GenMagic](https://github.com/yumaheymans/comfyui-genmagic) - Pay-as-you-go API nodes for Veo 3.1, Wan 3.0, HappyWan (45s), Seedance 2.5, Hailuo 3, Runway Gen-4.5, Nano Banana 2.1, speech, and music on one API key with no local GPU required ([Comfy Registry](https://registry.comfy.org/nodes/genmagic)). (Paid)
+- [GenMagic](https://github.com/founden-bot/comfyui-genmagic) - Pay-as-you-go cloud API nodes (v1.2.1) for Veo 3.1, Seedance 2.6, Meta Muse Video 2, Wan 3.0, FLUX 3.1, Nano Banana 3, Remove Background, speech, music, and a Batch Video & Image node (up to 100 items with dry-run estimate and spend cap) on one API key with no local GPU required ([Comfy Registry](https://registry.comfy.org/nodes/genmagic)). (Paid)
 - [Wan for ComfyUI](https://github.com/AceDataCloud/WanComfyUI) - Wan video nodes for submitting one hosted generation task, retrieving it by ID, and loading the completed media. (Paid)
 - [ComfyUI AssetFeed](https://github.com/assetfeed/comfyui-assetfeed) - Nodes for AssetFeed OCR (image to text) and AI text check. (Freemium)
 - [ComfyUI-XAPIKEY](https://github.com/thieuhoangviet/ComfyUI-XAPIKEY) - Unified LLM prompt enhancer, native 4K image generation, and XVoice Studio TTS nodes with live catalog sync and pay-as-you-go pricing. (Freemium)
@@ -32,6 +32,7 @@
 
 ## Workflows
 
+- [GenMagic ComfyUI Video Workflows](https://github.com/founden-bot/genmagic-comfyui-video-workflows) - Four importable ComfyUI AI video workflows (Veo 3.1 Lite audio, Seedance 2.6 Flash, Wan 3.0 e-commerce product ad, and multi-clip Batch Product Reels with dry-run price estimate and budget cap). (Paid)
 - [MiniMax H3 on One RTX 3090](https://github.com/yanbangqing-beep/h3-3090-bench) - API-format MiniMax H3 workflows (FL2VA / Ref2VA, 2-step Spark vs 8-step dense) with 27 benchmark runs, `nvidia-smi` peak memory, and raw logs on a single 24GB RTX 3090.
 - [ComfyUI Workflow Inspector](https://github.com/william08190/comfyui-workflow-inspector) - Browser-only workflow JSON diagnostics for output nodes, preview branches, duration/FPS fields, prompts, seeds, workflow diffs, and repair briefs.
 - [FramesField ComfyUI API Graphs & VRAM Fit Checker](https://github.com/imtiazrayhan/framesfield-library/tree/main/comfyui) - Verified Apache 2.0 and open-weight ComfyUI API JSON workflows (Wan 2.2 I2V, LTX-2, FLUX) with guaranteed terminal output nodes, paired with a browser-local [GPU & VRAM Fit Checker](https://framesfield.com/tools/vram-calculator).
